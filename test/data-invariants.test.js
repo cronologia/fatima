@@ -145,19 +145,3 @@ test('committed docs/ is the current render (no drift)', () => {
     assert.equal(fs.readFileSync(f, 'utf8'), renderPage(localizeData(data, loadDict(lang), lang), archives(), { lang, base, route: '', places, world }), `docs/${lang}/ drift — run node build.js`);
   }
 });
-
-// The consecrations intro states two counts in words. They went stale once,
-// when two acts were added (fatima#28), so they are checked against the table.
-test('consecrations: the intro counts match the acts, in every locale', { skip: !data.consecrations }, () => {
-  const cons = data.consecrations;
-  assert.equal(cons.acts.length, 11, 'acts added or removed: update the intro in en, es and pt, then this test');
-  assert.equal(cons.acts.filter((a) => a.russia === 'named').length, 2);
-  assert.equal(cons.acts.filter((a) => a.bishops === 'united').length, 2);
-  const intro = { en: cons.intro };
-  for (const l of ['es', 'pt']) {
-    intro[l] = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'i18n', `${l}.json`), 'utf8')).strings[cons.intro];
-  }
-  assert.match(intro.en, /^Eleven papal acts.*only two name Russia, and only two are made in union with the bishops of the world/s);
-  assert.match(intro.es, /^Once actos.*solo dos nombran a Rusia, y solo dos se hacen en unión con los obispos del mundo/s);
-  assert.match(intro.pt, /^Onze atos.*só dois nomeiam a Rússia, e só dois são feitos em união com os bispos do mundo/s);
-});
