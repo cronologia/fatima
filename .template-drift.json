@@ -3,7 +3,7 @@
   "customized": {
     "renderPage": {
       "reason": "the papal consecrations section and its nav link (Fátima's own; renderConsecrations)",
-      "base": "4ba34932b541"
+      "base": "fde8750944c2"
     }
   }
 }

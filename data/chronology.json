@@ -107,6 +107,7 @@
   ],
   "events": [
     {
+      "id": "diocese-of-leiria-suppressed",
       "year": 1881,
       "date": "1881-09-30",
       "dateVerified": true,
@@ -120,6 +121,7 @@
       ]
     },
     {
+      "id": "republic-proclaimed-in-portugal",
       "year": 1910,
       "date": "1910-10-05",
       "dateVerified": true,
@@ -132,6 +134,7 @@
       ]
     },
     {
+      "id": "law-of-separation-of-church-and-state",
       "year": 1911,
       "date": "1911-04-20",
       "dateVerified": true,
@@ -144,6 +147,7 @@
       ]
     },
     {
+      "id": "three-apparitions-of-an-angel-reported",
       "year": 1916,
       "date": "1916",
       "dateVerified": false,
@@ -157,6 +161,7 @@
       ]
     },
     {
+      "id": "first-reported-apparition",
       "year": 1917,
       "date": "1917-05-13",
       "dateVerified": true,
@@ -169,6 +174,7 @@
       ]
     },
     {
+      "id": "second-reported-apparition",
       "year": 1917,
       "date": "1917-06-13",
       "dateVerified": true,
@@ -180,6 +186,7 @@
       ]
     },
     {
+      "id": "third-reported-apparition-the-secret",
       "year": 1917,
       "date": "1917-07-13",
       "dateVerified": true,
@@ -192,6 +199,7 @@
       ]
     },
     {
+      "id": "august-children-detained-apparition-reported",
       "year": 1917,
       "date": "1917-08-19",
       "dateVerified": true,
@@ -204,6 +212,7 @@
       ]
     },
     {
+      "id": "fifth-reported-apparition",
       "year": 1917,
       "date": "1917-09-13",
       "dateVerified": true,
@@ -215,6 +224,7 @@
       ]
     },
     {
+      "id": "sixth-reported-apparition-the-miracle-of-the-sun",
       "year": 1917,
       "date": "1917-10-13",
       "dateVerified": true,
@@ -228,6 +238,7 @@
       ]
     },
     {
+      "id": "o-seculo-publishes-avelino-de-almeidas-report",
       "year": 1917,
       "date": "1917-10-15",
       "dateVerified": true,
@@ -240,6 +251,7 @@
       ]
     },
     {
+      "id": "diocese-of-leiria-restored-by-the-bull-quo",
       "year": 1918,
       "date": "1918-01-17",
       "dateVerified": true,
@@ -254,6 +266,7 @@
       ]
     },
     {
+      "id": "death-of-francisco-marto",
       "year": 1919,
       "date": "1919-04-04",
       "dateVerified": true,
@@ -266,6 +279,7 @@
       ]
     },
     {
+      "id": "capelinha-das-aparicoes-built-at-the-cova",
       "year": 1919,
       "date": "1919-04-28 – 1919-06-15",
       "dateVerified": true,
@@ -277,6 +291,7 @@
       ]
     },
     {
+      "id": "death-of-jacinta-marto",
       "year": 1920,
       "date": "1920-02-20",
       "dateVerified": true,
@@ -289,6 +304,7 @@
       ]
     },
     {
+      "id": "first-resident-bishop-of-the-restored-diocese",
       "year": 1920,
       "date": "1920-05-15",
       "dateVerified": true,
@@ -301,6 +317,7 @@
       ]
     },
     {
+      "id": "bomb-attack-destroys-the-capelinha",
       "year": 1922,
       "date": "1922-03-06",
       "dateVerified": true,
@@ -314,6 +331,7 @@
       ]
     },
     {
+      "id": "canonical-process-opened",
       "year": 1922,
       "date": "1922-05-03",
       "dateVerified": true,
@@ -326,6 +344,7 @@
       ]
     },
     {
+      "id": "voz-da-fatima-begins-monthly-publication",
       "year": 1922,
       "date": "1922-10-13",
       "dateVerified": true,
@@ -339,6 +358,7 @@
       ]
     },
     {
+      "id": "canonical-commissions-report",
       "year": 1930,
       "date": "1930-04-13",
       "dateVerified": true,
@@ -350,6 +370,7 @@
       ]
     },
     {
+      "id": "pastoral-letter-a-divina-providencia",
       "year": 1930,
       "date": "1930-10-13",
       "dateVerified": true,
@@ -362,6 +383,7 @@
       ]
     },
     {
+      "id": "lucias-memoirs-written-the-source-of-the-secrets",
       "year": 1935,
       "date": "1935–1944",
       "dateVerified": true,
@@ -374,6 +396,7 @@
       ]
     },
     {
+      "id": "pius-xii-consecrates-the-church-and-the-world",
       "year": 1942,
       "date": "1942-10-31",
       "dateVerified": true,
@@ -385,6 +408,7 @@
       ]
     },
     {
+      "id": "image-at-the-capelinha-crowned-by-a-papal-legate",
       "year": 1946,
       "date": "1946-05-13",
       "dateVerified": true,
@@ -397,6 +421,7 @@
       ]
     },
     {
+      "id": "dedication-of-the-basilica-of-our-lady",
       "year": 1953,
       "date": "1953-10-07",
       "dateVerified": true,
@@ -411,6 +436,7 @@
       ]
     },
     {
+      "id": "paul-vis-pilgrimage-to-fatima",
       "year": 1967,
       "date": "1967-05-13",
       "dateVerified": true,
@@ -422,6 +448,7 @@
       ]
     },
     {
+      "id": "decree-on-a-reported-cure-promulgated",
       "year": 1999,
       "date": "1999-06-28",
       "dateVerified": true,
@@ -433,6 +460,7 @@
       ]
     },
     {
+      "id": "beatification-of-francisco-and-jacinta-marto",
       "year": 2000,
       "date": "2000-05-13",
       "dateVerified": true,
@@ -445,6 +473,7 @@
       ]
     },
     {
+      "id": "third-secret-published",
       "year": 2000,
       "date": "2000-06-26",
       "dateVerified": true,
@@ -456,6 +485,7 @@
       ]
     },
     {
+      "id": "death-of-sister-lucia-the-last-of-the-seers",
       "year": 2005,
       "date": "2005-02-13",
       "dateVerified": true,
@@ -467,6 +497,7 @@
       ]
     },
     {
+      "id": "dedication-of-the-basilica-of-the-most-holy",
       "year": 2007,
       "date": "2007-10-12",
       "dateVerified": true,
@@ -478,6 +509,7 @@
       ]
     },
     {
+      "id": "decree-on-a-second-reported-cure-promulgated",
       "year": 2017,
       "date": "2017-03-23",
       "dateVerified": true,
@@ -491,6 +523,7 @@
       ]
     },
     {
+      "id": "canonization-of-francisco-and-jacinta-marto",
       "year": 2017,
       "date": "2017-05-13",
       "dateVerified": true,
@@ -504,6 +537,7 @@
   ],
   "figures": [
     {
+      "id": "lucia-dos-santos-irma-lucia",
       "name": "Lúcia dos Santos (Irmã Lúcia)",
       "role": "The eldest of the three seers and the only one to survive to adulthood; as a Dorothean sister and later a Carmelite in Coimbra she wrote the memoirs (1935–1941) and the 1944 manuscript that are the principal — and retrospective — source for the Angel apparitions and the 'Secret'.",
       "dates": "1907–2005",
@@ -514,6 +548,7 @@
       ]
     },
     {
+      "id": "francisco-marto",
       "name": "Francisco Marto",
       "role": "Seer, brother of Jacinta and cousin of Lúcia; in the children's account he saw but did not hear the Lady. Died in 1919; beatified in 2000 and canonized in 2017.",
       "dates": "1908–1919",
@@ -525,6 +560,7 @@
       ]
     },
     {
+      "id": "jacinta-marto",
       "name": "Jacinta Marto",
       "role": "The youngest seer, sister of Francisco. Died in Lisbon in 1920 after a long illness; beatified in 2000 and canonized in 2017.",
       "dates": "1910–1920",
@@ -536,6 +572,7 @@
       ]
     },
     {
+      "id": "jose-alves-correia-da-silva",
       "name": "José Alves Correia da Silva",
       "role": "Bishop of Leiria (1920–1957). Opened the canonical process on the Fátima events in 1922 and, in the pastoral letter 'A Divina Providência' of 13 October 1930, declared the visions worthy of belief and officially permitted the cult of Our Lady of Fátima.",
       "dates": "1872–1957",
@@ -546,6 +583,7 @@
       ]
     },
     {
+      "id": "avelino-de-almeida",
       "name": "Avelino de Almeida",
       "role": "Journalist of the Lisbon daily O Século, present at the Cova da Iria on 13 October 1917; his reports in O Século (15 October) and Ilustração Portuguesa (29 October) are the best-known contemporary press attestation of the 'Miracle of the Sun'. He recorded what the crowd saw and cried without endorsing a supernatural reading.",
       "dates": "1873–1932",
@@ -556,6 +594,7 @@
       ]
     },
     {
+      "id": "manuel-nunes-formigao",
       "name": "Manuel Nunes Formigão",
       "role": "Canon and seminary professor who interrogated the children from September 1917 and served on the canonical commission named in 1922; his interrogations are among the earliest written records of the seers' accounts.",
       "dates": "1883–1958",
@@ -657,6 +696,7 @@
       }
     ]
   },
+  "sourcing": {},
   "references": [
     {
       "id": "fatima-narrativa",
