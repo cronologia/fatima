@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/archive-refs.js",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "snapshots": {
     "https://agencia.ecclesia.pt/portal/aparicoes-90-anos-de-fatima/": {
       "refId": "ecclesia-90-anos",
@@ -176,11 +176,23 @@
       "timestamp": "20250811095915",
       "checkedAt": "2026-08-10"
     },
+    "https://www.vatican.va/content/john-paul-ii/it/letters/1983/documents/hf_jp-ii_let_19831208_vescovi-immacolata-concezione.html": {
+      "refId": "jpii-1983-lettera-vescovi",
+      "archiveUrl": "https://web.archive.org/web/20261124042007/https://www.vatican.va/content/john-paul-ii/it/letters/1983/documents/hf_jp-ii_let_19831208_vescovi-immacolata-concezione.html",
+      "timestamp": "20261124042007",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.vatican.va/content/john-paul-ii/it/speeches/1991/may/documents/hf_jp-ii_spe_19910513_atto-affidamento-fatima.html": {
       "refId": "jpii-1991-affidamento-fatima",
       "archiveUrl": "https://web.archive.org/web/20260514162222/https://www.vatican.va/content/john-paul-ii/it/speeches/1991/may/documents/hf_jp-ii_spe_19910513_atto-affidamento-fatima.html",
       "timestamp": "20260514162222",
       "checkedAt": "2026-08-10"
+    },
+    "https://www.vatican.va/content/john-paul-ii/pt/speeches/1982/may/documents/hf_jp-ii_spe_19820513_vergine-fatima.html": {
+      "refId": "jpii-1982-atto-fatima",
+      "archiveUrl": "https://web.archive.org/web/20260207083610/https://www.vatican.va/content/john-paul-ii/pt/speeches/1982/may/documents/hf_jp-ii_spe_19820513_vergine-fatima.html",
+      "timestamp": "20260207083610",
+      "checkedAt": "2026-12-26"
     },
     "https://www.vatican.va/content/paul-vi/en/apost_exhortations/documents/hf_p-vi_exh_19670513_signum-magnum.html": {
       "refId": "pvi-signum-magnum",
@@ -211,6 +223,12 @@
       "archiveUrl": "https://web.archive.org/web/20260508144743/https://www.vatican.va/content/pius-xii/it/speeches/1942/documents/hf_p-xii_spe_19421031_immaculata.html",
       "timestamp": "20260508144743",
       "checkedAt": "2026-08-10"
+    },
+    "https://www.vatican.va/content/pius-xii/pt/speeches/1942/documents/hf_p-xii_spe_19421031_immaculata.html": {
+      "refId": "pxii-1942-radio",
+      "archiveUrl": "https://web.archive.org/web/20260511055840/https://www.vatican.va/content/pius-xii/pt/speeches/1942/documents/hf_p-xii_spe_19421031_immaculata.html",
+      "timestamp": "20260511055840",
+      "checkedAt": "2026-12-26"
     },
     "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20000626_message-fatima_en.html": {
       "refId": "cdf-message-fatima",
