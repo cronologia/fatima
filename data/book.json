@@ -1,0 +1,247 @@
+{
+  "title": {
+    "pt": "Fátima"
+  },
+  "subtitle": {
+    "pt": "O que foi relatado, quem o escreveu e o que a Igreja julgou (1881–2017)"
+  },
+  "series": {
+    "pt": "Cronologia · Volume IV"
+  },
+  "note": {
+    "pt": "Este livro não toma posição sobre se as aparições aconteceram. Diz quem relatou o quê, quando isso foi escrito e que ato da Igreja tratou de quê. As citações em português seguem a grafia da edição consultada; as de outras línguas foram traduzidas por este projeto."
+  },
+  "parts": [
+    {
+      "title": {
+        "pt": "Antes e durante"
+      },
+      "chapters": [
+        {
+          "id": "uma-paroquia-sem-bispo",
+          "status": "planned",
+          "title": {
+            "pt": "Uma paróquia sem bispo"
+          },
+          "summary": {
+            "pt": "A diocese suprimida, a República que separou Igreja e Estado, e a volta de um bispo a Leiria."
+          },
+          "events": [
+            "diocese-of-leiria-suppressed",
+            "republic-proclaimed-in-portugal",
+            "law-of-separation-of-church-and-state",
+            "diocese-of-leiria-restored-by-the-bull-quo",
+            "first-resident-bishop-of-the-restored-diocese"
+          ]
+        },
+        {
+          "id": "seis-meses-em-1917",
+          "status": "written",
+          "title": {
+            "pt": "Seis meses em 1917"
+          },
+          "summary": {
+            "pt": "O que três crianças relataram de maio a outubro, e o que se pôs por escrito naquele mesmo ano."
+          },
+          "events": [
+            "first-reported-apparition",
+            "parish-priest-first-questions-lucia",
+            "second-reported-apparition",
+            "third-reported-apparition-the-secret",
+            "o-seculo-prints-the-first-press-report",
+            "august-children-detained-apparition-reported",
+            "fifth-reported-apparition",
+            "formigao-questions-the-three-children",
+            "sixth-reported-apparition-the-miracle-of-the-sun",
+            "o-seculo-publishes-avelino-de-almeidas-report",
+            "domingos-pinto-coelho-urges-reserve-in-a-ordem",
+            "patriarchate-asks-for-witness-statements"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "pt": "Do relato ao juízo"
+      },
+      "chapters": [
+        {
+          "id": "uma-capela-e-uma-bomba",
+          "status": "planned",
+          "title": {
+            "pt": "Uma capela e uma bomba"
+          },
+          "summary": {
+            "pt": "A morte de Francisco e de Jacinta, a primeira capela, o atentado de 1922 e um boletim mensal."
+          },
+          "events": [
+            "death-of-francisco-marto",
+            "capelinha-das-aparicoes-built-at-the-cova",
+            "death-of-jacinta-marto",
+            "bomb-attack-destroys-the-capelinha",
+            "voz-da-fatima-begins-monthly-publication"
+          ]
+        },
+        {
+          "id": "o-juizo-do-bispo",
+          "status": "planned",
+          "title": {
+            "pt": "O juízo do bispo"
+          },
+          "summary": {
+            "pt": "Oito anos de processo, um relatório e a carta pastoral de 1930: quem julgou, o quê, e com que palavras."
+          },
+          "events": [
+            "canonical-process-opened",
+            "canonical-commissions-report",
+            "pastoral-letter-a-divina-providencia"
+          ]
+        },
+        {
+          "id": "o-que-lucia-escreveu-depois",
+          "status": "planned",
+          "title": {
+            "pt": "O que Lúcia escreveu depois"
+          },
+          "summary": {
+            "pt": "As memórias, o manuscrito de 1944 e os relatos do Anjo de 1916, que só elas trazem."
+          },
+          "events": [
+            "three-apparitions-of-an-angel-reported",
+            "lucias-memoirs-written-the-source-of-the-secrets"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "pt": "Papas, segredo e santos"
+      },
+      "chapters": [
+        {
+          "id": "os-papas-e-fatima",
+          "status": "planned",
+          "title": {
+            "pt": "Os papas e Fátima"
+          },
+          "summary": {
+            "pt": "Uma consagração, uma coroa, uma basílica e a primeira visita de um papa."
+          },
+          "events": [
+            "pius-xii-consecrates-the-church-and-the-world",
+            "image-at-the-capelinha-crowned-by-a-papal-legate",
+            "dedication-of-the-basilica-of-our-lady",
+            "paul-vis-pilgrimage-to-fatima"
+          ]
+        },
+        {
+          "id": "o-segredo-publicado",
+          "status": "planned",
+          "title": {
+            "pt": "O segredo publicado"
+          },
+          "summary": {
+            "pt": "O texto que Roma guardou, a sua publicação em 2000 e os últimos anos de Lúcia."
+          },
+          "events": [
+            "third-secret-published",
+            "death-of-sister-lucia-the-last-of-the-seers",
+            "dedication-of-the-basilica-of-the-most-holy"
+          ]
+        },
+        {
+          "id": "duas-curas-e-dois-santos",
+          "status": "planned",
+          "title": {
+            "pt": "Duas curas e dois santos"
+          },
+          "summary": {
+            "pt": "O que Roma julgou sobre Francisco e Jacinta: dois decretos, uma beatificação e uma canonização."
+          },
+          "events": [
+            "decree-on-a-reported-cure-promulgated",
+            "beatification-of-francisco-and-jacinta-marto",
+            "decree-on-a-second-reported-cure-promulgated",
+            "canonization-of-francisco-and-jacinta-marto"
+          ]
+        }
+      ]
+    }
+  ],
+  "omitted": [],
+  "figures": [
+    {
+      "id": "multidoes",
+      "key": "numbersChart",
+      "title": {
+        "pt": "Quantas pessoas? As mesmas multidões em 1917 e em 1918"
+      }
+    }
+  ],
+  "people": [
+    {
+      "id": "lucia-dos-santos-irma-lucia",
+      "index": "Santos, Lúcia dos (Irmã Lúcia)"
+    },
+    {
+      "id": "francisco-marto",
+      "index": "Marto, Francisco"
+    },
+    {
+      "id": "jacinta-marto",
+      "index": "Marto, Jacinta"
+    },
+    {
+      "id": "manuel-marques-ferreira",
+      "index": "Ferreira, Manuel Marques"
+    },
+    {
+      "id": "artur-de-oliveira-santos",
+      "index": "Santos, Artur de Oliveira"
+    },
+    {
+      "id": "manuel-nunes-formigao",
+      "index": "Formigão, Manuel Nunes"
+    },
+    {
+      "id": "avelino-de-almeida",
+      "index": "Almeida, Avelino de"
+    },
+    {
+      "id": "domingos-pinto-coelho",
+      "index": "Coelho, Domingos Pinto"
+    },
+    {
+      "id": "jose-ferreira-de-lacerda",
+      "index": "Lacerda, José Ferreira de"
+    },
+    {
+      "id": "leonor-de-avelar-e-silva-constancio",
+      "index": "Constâncio, Leonor de Avelar e Silva"
+    },
+    {
+      "id": "joao-marto",
+      "index": "Marto, João"
+    },
+    {
+      "id": "maria-rosa",
+      "index": "Maria Rosa, mãe de Lúcia"
+    },
+    {
+      "id": "manuel-pereira-da-silva",
+      "index": "Silva, Manuel Pereira da"
+    },
+    {
+      "id": "luis-de-andrade-e-silva",
+      "index": "Silva, Luís de Andrade e"
+    },
+    {
+      "id": "manuel-antonio-de-paula",
+      "index": "Paula, Manuel António de"
+    },
+    {
+      "id": "joao-evangelista-de-lima-vidal",
+      "index": "Vidal, João Evangelista de Lima"
+    }
+  ]
+}

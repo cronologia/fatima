@@ -38,6 +38,8 @@ data/i18n/{es,pt}.json   Translation caches (committed). In THIS repo they are H
 data/archives.json       MACHINE-GENERATED Wayback snapshot cache (written by scripts/archive-refs.js; committed)
 data/glossary-terms.json VENDORED, PINNED list of cronologia/glossary term ids (written by scripts/sync-glossary-terms.js; committed) — validates [[term-id]] cross-links offline
 data/places.json         VENDORED, PINNED copy of the cronologia/core gazetteer (written by scripts/sync-places.js; committed) — coordinates for the optional placesMap renderer; only needed when placesMap is declared
+data/book.json           The book's plan (core ADR-0011): parts, chapters, figures, index of people
+book/pt/                 The book's prose, Brazilian Portuguese, one file per written chapter (book/out/ is ignored)
 src/styles.css           Stylesheet (copied into the build)
 src/river.js             Time-river filters, find box and reading window (core#108); copied into the build only when meta.layout is "river"
 .template-drift.json      The template build.js functions this site customises on purpose, with reasons (checked by core tools/build-drift.py)
@@ -198,6 +200,40 @@ byte-identical to a build without the feature. Shapes are shown in
 Print baseline: `src/styles.css` ships an `@media print` block (nav/chips
 hidden, figures `break-inside: avoid`, the subway SVG scaled to page width) —
 extend it when adding a new visualization.
+
+## The book (optional; core ADR-0011)
+
+`node scripts/book.js pt --draft` compiles the book and marks each unwritten
+chapter as such. Without `--draft` it makes the final book and refuses them.
+`--check` writes nothing; `--html` needs no browser. `node build.js` never runs
+it, and a site without `data/book.json` has no book and does not change.
+
+**The plan**, `data/book.json`. Texts for the reader are objects by language.
+
+- `title`, `subtitle`, `series`, `note` (printed after the title page).
+- `parts[]`: `title`, `chapters[]`. A chapter has a permanent `id`, `status`
+  ("written" or "planned"), `title`, `summary` and `events` (event ids).
+- `omitted[]`: `event` and `reason`. The book prints the reasons. Every event of
+  the dataset is in one chapter or here; a new event fails the check until placed.
+- `figures[]`: `id`, `key`, `title`, and `events: "chapter"` to draw only the
+  chapter's own events. Keys: `ribbon`, `threads`, `sourcing`, `approvalLadder`,
+  `lineage`, `branchTimeline`, `numbersChart`, `map`, `placesMap`.
+- `people[]`: `id` and `index`, the name as the index sorts it ("McGivney, Michael").
+
+**The prose**, `book/<lang>/<chapter-id>.md`: paragraphs, `##`, `###`, `> `,
+`---`, `*em*`, `**strong**`, and:
+
+| Write | Meaning |
+|---|---|
+| `{{event:id}}` | the chapter tells this event here; required once for each planned event |
+| `[@ref-id]`, `[@a; @b]`, `[@a, p. 12]` | a note |
+| `{{see:event-id}}` | "see p. N", or the chapter while that one is unwritten |
+| `{{figure:id}}` | a figure, in a paragraph of its own |
+| `[the words](person:id)` | an entry in the index of people |
+
+Every factual sentence rests on the dataset; a fact it lacks goes into the dataset
+first. After writing, look at every page of the PDF: the script catches a figure
+that is too wide and a wrong page number, not a bad line break.
 
 ## Thread lanes (optional, off by default — schema only; renderer pending, core#23)
 

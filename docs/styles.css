@@ -194,6 +194,9 @@ figure.numbers-chart { margin: 1rem 0 0; }
 .nc-value { flex: 1 1 100%; margin-left: 3rem; font-size: .82rem; color: var(--ink); }
 .nc-axis { display: flex; align-items: center; gap: .6rem; margin-top: .15rem; }
 .nc-ticks { flex: 1 1 140px; min-width: 120px; display: flex; justify-content: space-between; font-size: .7rem; color: var(--muted); }
+/* the axis row's empty value cell would take most of the row and pull the
+   tick labels away from the bars they measure */
+.nc-axis .nc-value { display: none; }
 .nc-c0 { background: #c2571f; } .nc-c1 { background: #2f7d4f; } .nc-c2 { background: #7b4fa6; }
 .nc-c3 { background: #b02a37; } .nc-c4 { background: #0f7f8b; } .nc-c5 { background: #946200; }
 figure.numbers-chart figcaption { margin-top: .25rem; }
