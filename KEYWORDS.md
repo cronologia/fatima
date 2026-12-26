@@ -66,8 +66,12 @@ what established that the corpus is entire.
 - **Loca do Cabeço** — the 1916 Angel site (also *Cabeço*).
 - **Valinhos** — the 19 August 1917 site.
 - **Vila Nova de Ourém** — the county whose administrator detained the children
-  on 13 August 1917. Often shortened to **Ourém**; the administrator is usually
-  named in sources as *Artur de Oliveira Santos* — **(to verify)**.
+  on 13 August 1917. Often shortened to **Ourém**; the administrator was
+  *Artur de Oliveira Santos* (named in the DCF selection, docs. 6 and 36).
+- **Domingos Pinto Coelho** — the Catholic lawyer who wrote with reserve in
+  *A Ordem*; he also signed **"A. de F."** (DCF selection, p. 449, note).
+- **"carrasqueira"** — the word the 1917 documents use for the small holm oak
+  (*azinheira*) of the reported apparitions; search for both.
 - **Leiria** — the diocese; restored 1918, renamed **Leiria-Fátima** in 1984.
 - **Pontevedra** and **Tuy** — where Lúcia wrote the memoirs. *Tuy* (Spanish) =
   *Tui* (Galician); both spellings occur.

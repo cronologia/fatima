@@ -51,6 +51,64 @@
       }
     ]
   },
+  "numbersChart": {
+    "heading": "How many people? The same crowds in 1917 and in 1918",
+    "navLabel": "Crowds",
+    "note": "Nobody counted the people at the Cova da Iria: every figure is an estimate by eye. The panels keep apart who gave the number and when. Each bar is drawn to the higher end of its range.",
+    "unitNote": "These series were written by different people, at different times and for different purposes, and are not directly comparable. The same parish priest gives two figures for August.",
+    "series": [
+      {
+        "label": "Written in 1917",
+        "sourceLabel": "Parish priest, a visitor, the press",
+        "unit": "people",
+        "axisMax": 50000,
+        "sources": [
+          "fatima-dcf-selecao"
+        ],
+        "points": [
+          {
+            "value": 6000,
+            "display": "August: 5,000–6,000 (letter of the parish priest, 25 August)"
+          },
+          {
+            "value": 20000,
+            "display": "September: 15,000–20,000 (a visitor, after 19 October)"
+          },
+          {
+            "value": 40000,
+            "display": "October: 30,000–40,000 (O Século, 15 October)"
+          },
+          {
+            "value": 50000,
+            "display": "October: about 50,000 (Ilustração Portuguesa, 29 October)"
+          }
+        ]
+      },
+      {
+        "label": "The parish priest's report",
+        "sourceLabel": "Fr Manuel Marques Ferreira, 6 August 1918",
+        "unit": "people",
+        "axisMax": 50000,
+        "sources": [
+          "fatima-dcf-selecao"
+        ],
+        "points": [
+          {
+            "value": 18000,
+            "display": "August: 15,000–18,000"
+          },
+          {
+            "value": 30000,
+            "display": "September: 25,000–30,000"
+          },
+          {
+            "value": 50000,
+            "display": "October: 40,000–50,000"
+          }
+        ]
+      }
+    ]
+  },
   "facts": [
     {
       "label": "What it is",
@@ -153,11 +211,12 @@
       "dateVerified": false,
       "place": "Loca do Cabeço and Aljustrel, Fátima, Portugal",
       "title": "Three apparitions of an Angel reported (retrospective attestation)",
-      "text": "According to Lúcia's later memoirs, an Angel — 'the Angel of Peace', who also called himself 'the Angel of Portugal' — appeared three times to the three children: in spring at the Loca do Cabeço, in summer at the well in the yard of Lúcia's family home, and in autumn again at the Loca do Cabeço, where he gave them Communion. The Sanctuary's own narrative dates these only by season. Note: the Angel apparitions are attested retrospectively, principally in Lúcia's Second and Fourth Memoirs (1937, 1941), not in the 1917 interrogations.",
+      "text": "According to Lúcia's later memoirs, an Angel — 'the Angel of Peace', who also called himself 'the Angel of Portugal' — appeared three times to the three children: in spring at the Loca do Cabeço, in summer at the well in the yard of Lúcia's family home, and in autumn again at the Loca do Cabeço, where he gave them Communion. The Sanctuary's own narrative dates these only by season. Note: the Angel apparitions are attested retrospectively, principally in Lúcia's Second and Fourth Memoirs (1937, 1941), not in the 1917 interrogations. What the 1917 record does carry is a different account: on 2 November 1917 Lúcia told Fr Manuel Nunes Formigão that the year before, at the Cabeço, she had seen a white figure 'like a person wrapped in a sheet', which said nothing; asked whether it was Our Lady, she answered that she did not think so (Documentação Crítica de Fátima, doc. 22). The Sanctuary's narrative places a similar silent figure, described in her memoirs, in 1915. This site records both accounts and does not equate either with the Angel.",
       "sources": [
         "fatima-narrativa",
         "fatima-cronologia-videntes",
-        "cdf-message-fatima"
+        "cdf-message-fatima",
+        "fatima-dcf-selecao"
       ]
     },
     {
@@ -167,11 +226,34 @@
       "dateVerified": true,
       "place": "Cova da Iria, Fátima, Portugal",
       "title": "First reported apparition",
-      "text": "While pasturing sheep at the Cova da Iria, the three children reported seeing 'a Lady dressed in white, more brilliant than the sun', who said she was 'from Heaven' and asked them to return on the 13th of each month for six months.",
+      "text": "While pasturing sheep at the Cova da Iria, the three children reported seeing a lady in white over a small holm oak, who said she was from Heaven and asked them to come back every month for six months. The notes the parish priest took from Lúcia about a fortnight later (Documentação Crítica de Fátima, doc. 1) speak of 'a woman' dressed in white and gold; the children were 10, 8 and 7 years old. The Sanctuary's narrative follows Lúcia's Fourth Memoir (1941), which adds what the 1917 notes do not have: a request that the children offer themselves to God and bear sufferings for sinners. In the notes, two flashes of lightning come first and the children, frightened, start to leave; the lady tells them not to be afraid and says 'my place is Heaven'. Asked whether the war would last long, she could not yet say; Lúcia and Jacinta would go to Heaven, and Francisco 'still has to say his beads'. 13 May was a Sunday (p. 114, note).",
       "sources": [
         "fatima-narrativa",
         "fatima-dcf-selecao"
+      ],
+      "figures": [
+        "lucia-dos-santos-irma-lucia",
+        "francisco-marto",
+        "jacinta-marto"
       ]
+    },
+    {
+      "id": "parish-priest-first-questions-lucia",
+      "year": 1917,
+      "date": "1917-05-27",
+      "dateVerified": false,
+      "place": "Fátima, Portugal",
+      "title": "The parish priest first questions Lúcia",
+      "text": "Fr Manuel Marques Ferreira, parish priest of Fátima, questioned Lúcia about 13 May and wrote down her answers. His notes open the Sanctuary's selection of documents (Documentação Crítica de Fátima, doc. 1). He questioned her again after each of the following months' reports (docs. 2, 3, 5, 8, 14), and signed a fuller version under oath on 6 August 1918 (doc. 36), saying he had kept an outward indifference until there was proof or the Church spoke. The notes themselves are lost, according to a biographical article published by the diocese; it says that Fr José Ferreira de Lacerda is thought to have copied most of them in October 1917. The one-volume selection used here leaves out the description of each manuscript.",
+      "sources": [
+        "fatima-dcf-selecao",
+        "leiria-fatima-paroco"
+      ],
+      "figures": [
+        "manuel-marques-ferreira",
+        "lucia-dos-santos-irma-lucia"
+      ],
+      "dateNote": "The edition dates these notes only approximately: 'c. 27 May 1917'."
     },
     {
       "id": "second-reported-apparition",
@@ -180,9 +262,15 @@
       "dateVerified": true,
       "place": "Cova da Iria, Fátima, Portugal",
       "title": "Second reported apparition",
-      "text": "Before a group of about fifty people, the children reported a second apparition; in their account the Lady announced she would soon take Francisco and Jacinta to Heaven and asked for devotion to the Immaculate Heart of Mary.",
+      "text": "Before a group of about fifty people, the children reported a second apparition. The parish priest's notes from Lúcia that June (Documentação Crítica de Fátima, doc. 2) record two requests: to come back on the 13th and to learn to read. The announcement that Francisco and Jacinta would soon be taken to Heaven, and the devotion to the Immaculate Heart of Mary, come from Lúcia's Fourth Memoir (1941), written after both had died; the notes of June 1917 do not mention them.",
       "sources": [
-        "fatima-narrativa"
+        "fatima-narrativa",
+        "fatima-dcf-selecao"
+      ],
+      "figures": [
+        "lucia-dos-santos-irma-lucia",
+        "francisco-marto",
+        "jacinta-marto"
       ]
     },
     {
@@ -192,10 +280,29 @@
       "dateVerified": true,
       "place": "Cova da Iria, Fátima, Portugal",
       "title": "Third reported apparition; the 'Secret'",
-      "text": "Before a crowd the Sanctuary's narrative gives as 4,000–5,000 'or 2,000 to 3,000', the children reported a vision they later described as including hell, and a promise of a miracle in October 'so that all may believe'. The three-part 'Secret' associated with this date is attested retrospectively: its first two parts were written down in Lúcia's Third Memoir (31 August 1941), the third part on 3 January 1944 — a sourcing caveat, not a verdict.",
+      "text": "Before a crowd the Sanctuary's narrative gives as 4,000–5,000 'or 2,000 to 3,000', the children reported a third apparition. The next day the parish priest noted from Lúcia a request to pray the rosary so that the war might abate, and a promise that in three months everyone would be made to believe (Documentação Crítica de Fátima, doc. 3); his notes mention no secret and no vision of hell. That the children were keeping a secret is on record from August and September 1917, but its date varied: Lúcia and Jacinta placed it in June, and Jacinta, on 2 November, in July (docs. 9, 11, 22). Its content is attested only later: the first two parts, with the vision of hell, in Lúcia's Third Memoir (31 August 1941), the third part on 3 January 1944 — a sourcing caveat, not a verdict.",
       "sources": [
         "fatima-narrativa",
-        "cdf-message-fatima"
+        "cdf-message-fatima",
+        "fatima-dcf-selecao"
+      ],
+      "figures": [
+        "lucia-dos-santos-irma-lucia",
+        "francisco-marto",
+        "jacinta-marto"
+      ]
+    },
+    {
+      "id": "o-seculo-prints-the-first-press-report",
+      "year": 1917,
+      "date": "1917-07-23",
+      "dateVerified": true,
+      "place": "Lisbon, Portugal",
+      "title": "O Século prints the first press report",
+      "text": "The Lisbon daily O Século prints a letter from its correspondent at Meia Via, near Torres Novas, dated 21 July: according to the Sanctuary's editors, the first press report on Fátima (Documentação Crítica de Fátima, doc. 4). The correspondent had not been there on 13 July; he passes on what a woman told him, including that one of the children spoke of 'a kind of very pretty doll'. His own opinion was that it was a planned financial speculation around some mineral spring, and he called on the authorities to act.",
+      "sources": [
+        "fatima-dcf-selecao",
+        "analise-social-reis-2001"
       ]
     },
     {
@@ -205,10 +312,18 @@
       "dateVerified": true,
       "place": "Valinhos, Fátima, Portugal",
       "title": "August: children detained; apparition reported at Valinhos",
-      "text": "On 13 August the administrator of the county of Vila Nova de Ourém took the children into custody, so they were absent from the Cova da Iria, where a crowd had gathered: 15,000–18,000 people by the Sanctuary's figure, which adds that some writings speak of only 5,000. The children reported the month's apparition on 19 August at Valinhos, near Aljustrel.",
+      "text": "On 13 August Artur de Oliveira Santos, administrator of the county of Vila Nova de Ourém, had the parish priest question the children in his presence, drove them off saying he was taking them to the Cova da Iria, and kept them at Vila Nova de Ourém until 15 August. A crowd was waiting at the Cova: 5,000–6,000 people in the priest's letter of that month, 15,000–18,000 in his report of 1918 and in the Sanctuary's narrative. Some of the crowd accused the priest of complicity, and he denied it in the press (Documentação Crítica de Fátima, docs. 6 and 36). What happened during the detention is attested in layers: in September 1917 Lúcia said the administrator had pressed her for the secret (doc. 10); in September 1923 her mother said the boys of the family had seen the children playing on his veranda and well treated, and that a doctor examined them (doc. 80); the account of a threat to fry them in oil is in Lúcia's statement of 8 July 1924 (doc. 82), and a woman had spoken of threats of burning, naming no one, by December 1917 (doc. 32). The children reported the month's apparition on 19 August at Valinhos, near Aljustrel; João Marto, who was with them, said he had seen nothing (doc. 22). In the priest's report, he warned Lúcia before the administrator that whoever tells harmful lies goes to hell; she answered that she was not lying and had called no one there. The 1924 statement also says the three were taken to the gaol, then called one by one, the others being told that the one before had been burned; the 1917 report of threats also mentions a well.",
       "sources": [
         "fatima-narrativa",
-        "ecclesia-90-anos"
+        "ecclesia-90-anos",
+        "fatima-dcf-selecao"
+      ],
+      "figures": [
+        "lucia-dos-santos-irma-lucia",
+        "francisco-marto",
+        "jacinta-marto",
+        "artur-de-oliveira-santos",
+        "manuel-marques-ferreira"
       ]
     },
     {
@@ -218,9 +333,33 @@
       "dateVerified": true,
       "place": "Cova da Iria, Fátima, Portugal",
       "title": "Fifth reported apparition",
-      "text": "Before a crowd estimated at 20,000–30,000, the children reported that the Lady announced that in October Our Lord, Our Lady of Sorrows and Our Lady of Mount Carmel, and Saint Joseph with the Child Jesus would appear, and that a miracle would take place.",
+      "text": "Before a crowd put at 15,000–20,000 by a visitor that autumn (Documentação Crítica de Fátima, doc. 17), at 25,000–30,000 in the parish priest's report of 1918 (doc. 36) and at 20,000–30,000 in the Sanctuary's narrative, the children reported a fifth apparition. Two days later the parish priest noted from Lúcia that the war was 'about to end', that Saint Joseph would come in October to give peace to the world and Our Lord to bless the people, and that half of the money offered should help build a small chapel (doc. 8). Of the people there, some said they had seen a star, others that they had seen nothing (docs. 17, 32). The visitor of doc. 17, Leonor de Avelar e Silva Constâncio, herself noticed only a slight eclipse of the sun. Lúcia also told the priest that she had offered two letters and a bottle of scented water, and was told that this was 'not suitable for Heaven' (doc. 8).",
       "sources": [
-        "fatima-narrativa"
+        "fatima-narrativa",
+        "fatima-dcf-selecao"
+      ],
+      "figures": [
+        "lucia-dos-santos-irma-lucia",
+        "francisco-marto",
+        "jacinta-marto"
+      ]
+    },
+    {
+      "id": "formigao-questions-the-three-children",
+      "year": 1917,
+      "date": "1917-09-27",
+      "dateVerified": true,
+      "place": "Aljustrel, Fátima, Portugal",
+      "title": "Fr Formigão questions the three children",
+      "text": "Fr Manuel Nunes Formigão questions Francisco, Jacinta and Lúcia separately at Aljustrel (Documentação Crítica de Fátima, doc. 10). He found Lúcia visibly tired by constant visits and questioning, and her mother torn between the hope that the apparition was real and the fear that her daughter was the victim of a hallucination. Lúcia confirmed that there was a secret and refused to tell it, recited the prayer she said the Lady had taught them, and said nothing had appeared to her the year before. He judged the children sincere, set down as the gravest difficulty the short dress Jacinta described, and wrote that it was too early to say whether this was a work of God. He returned on 11 October, 19 October and 2–3 November (docs. 11, 18, 22). He argued that such young children would not keep up a lie for months despite detention and threats, some from local people who spoke of death if they were caught lying. On 11 October Lúcia's mother told him she had read the story of the La Salette apparition to her; Lúcia said she remembered it but had not dwelt on it.",
+      "sources": [
+        "fatima-dcf-selecao"
+      ],
+      "figures": [
+        "manuel-nunes-formigao",
+        "lucia-dos-santos-irma-lucia",
+        "francisco-marto",
+        "jacinta-marto"
       ]
     },
     {
@@ -230,11 +369,19 @@
       "dateVerified": true,
       "place": "Cova da Iria, Fátima, Portugal",
       "title": "Sixth reported apparition; the 'Miracle of the Sun'",
-      "text": "Before a crowd put at 30,000–40,000 in O Século (15 October 1917; Documentação Crítica de Fátima, doc. 13), at about 50,000 in Ilustração Portuguesa (29 October 1917, doc. 21) and at 50,000–70,000 in the Sanctuary's present-day narrative, the children reported that the Lady named herself 'the Lady of the Rosary' and asked for a chapel. Numerous onlookers — believers and non-believers — described unusual solar phenomena: in the words of O Século's correspondent Avelino de Almeida, the sun 'danced' ('bailou', 'segundo a típica expressão dos camponeses'). The site records what the witnesses and the press reported; it does not adjudicate the event.",
+      "text": "Before a crowd put at 30,000–40,000 in O Século (15 October 1917; Documentação Crítica de Fátima, doc. 13), at about 50,000 in Ilustração Portuguesa (29 October 1917, doc. 21) and at 50,000–70,000 in the Sanctuary's present-day narrative, the children reported a sixth apparition. Three days later the parish priest noted from Lúcia a request for a chapel and the words 'the war ends this very day'; she was unsure whether the Lady had said 'to the Lady of the Rosary' or 'I am the Lady of the Rosary' (doc. 14). The war went on for another year. Numerous onlookers — believers and non-believers — described unusual solar phenomena: in the words of O Século's correspondent Avelino de Almeida, the sun 'danced' ('bailou', 'segundo a típica expressão dos camponeses'). The accounts differ: a parish priest writing that night saw the sun spin like a firework wheel for more than eight minutes (doc. 12); another priest, about a hundred metres away, saw only yellow where others spoke of several colours (doc. 31); a visitor who arrived half an hour late saw nothing of it (doc. 17); and Domingos Pinto Coelho, a Catholic lawyer who was present, judged what he saw to be natural. The site records what the witnesses and the press reported; it does not adjudicate the event. Heard in 1923, Manuel António de Paula said he saw a dull sun and the people coloured red and gold, but not the rotation (doc. 80). The children's own accounts of the sun differ too: Lúcia told the parish priest she saw Saint Joseph with the Child and then Our Lord beside it (doc. 14); Francisco spoke of beautiful colours and Jacinta of the sun turning (doc. 18); on 19 October Lúcia said she had seen nothing in the sun because she was looking only at the Lady, though she mentioned what looked like the face of a man and a child (doc. 15).",
       "sources": [
         "fatima-narrativa",
         "fatima-dcf-selecao",
-        "ilustracao-portuguesa-facsimile"
+        "ilustracao-portuguesa-facsimile",
+        "analise-social-reis-2001"
+      ],
+      "figures": [
+        "lucia-dos-santos-irma-lucia",
+        "francisco-marto",
+        "jacinta-marto",
+        "avelino-de-almeida",
+        "domingos-pinto-coelho"
       ]
     },
     {
@@ -244,10 +391,46 @@
       "dateVerified": true,
       "place": "Lisbon, Portugal",
       "title": "O Século publishes Avelino de Almeida's report",
-      "text": "The anticlerical Lisbon daily O Século publishes 'Coisas espantosas! Como o sol bailou ao meio-dia em Fátima' by its special correspondent Avelino de Almeida, an eyewitness account of the crowd and the solar phenomena; on 29 October the same paper's magazine, Ilustração Portuguesa, publishes Judah Ruah's photographs of the crowd watching the sun. These press pieces are the canonical contemporary attestation of the event — reproduced in the Sanctuary's critical documentation.",
+      "text": "The anticlerical Lisbon daily O Século publishes 'Coisas espantosas! Como o sol bailou ao meio-dia em Fátima' by its special correspondent Avelino de Almeida, an eyewitness account of the crowd and the solar phenomena; on 29 October the same paper's magazine, Ilustração Portuguesa, publishes Judah Ruah's photographs of the crowd watching the sun. These press pieces are the canonical contemporary attestation of the event — reproduced in the Sanctuary's critical documentation. In the letter printed with them Almeida declined to choose between 'miracle', as the people cried, and 'natural phenomenon', as learned men said: he would only affirm what he saw, and left the rest to science and the Church. Almeida had once been at the Santarém seminary, where the friend he addressed was his companion (doc. 21, note). Not all the press comment was so reserved: on 2 December 1917 the freethinkers' Associação do Registo Civil issued a leaflet against 'the ridiculous comedy of Fátima', speaking of collective suggestion and of three children 'influenced or coached' (doc. 27).",
       "sources": [
         "fatima-dcf-selecao",
         "ilustracao-portuguesa-facsimile"
+      ],
+      "figures": [
+        "avelino-de-almeida"
+      ]
+    },
+    {
+      "id": "domingos-pinto-coelho-urges-reserve-in-a-ordem",
+      "year": 1917,
+      "date": "1917-10-16",
+      "dateVerified": true,
+      "place": "Lisbon, Portugal",
+      "title": "A Catholic daily prints a witness who saw no miracle",
+      "text": "The Lisbon Catholic daily A Ordem prints an article by Domingos Pinto Coelho, a Catholic lawyer and politician who had been at Fátima on 13 October. As the historian Bruno Cardoso Reis summarises it, he had been struck by what he saw but was not convinced it was a miracle: he said that he had since looked at the sun in similar weather with the same sensations, and put them down to seeing it through thin, fast-moving clouds. He asked Catholics for 'benevolent expectation … but no more'. The next day he added that the paper neither affirmed nor denied a miracle. Letters followed on both sides, and some readers cancelled their subscriptions.",
+      "sources": [
+        "analise-social-reis-2001"
+      ],
+      "figures": [
+        "domingos-pinto-coelho"
+      ]
+    },
+    {
+      "id": "patriarchate-asks-for-witness-statements",
+      "year": 1917,
+      "date": "1917-10-19",
+      "dateVerified": true,
+      "place": "Lisbon and Fátima, Portugal",
+      "title": "Lisbon asks for witness statements; the children are questioned about the war",
+      "text": "Archbishop João Evangelista de Lima Vidal, in charge of the Patriarchate of Lisbon while the cardinal patriarch was banished, instructs the vicar of Ourém to collect statements from trustworthy eyewitnesses of 13 October (Documentação Crítica de Fátima, doc. 16). The same day Fr Formigão finds the children worn out by questioning, and warns that their health is at risk. He puts it to Lúcia that the newspapers still report fighting; she answers that she only knows she heard that the war was ending on the 13th, and Jacinta that it will end (doc. 18). On 11 November another vicar, sending in sixteen statements, writes that some people's faith had cooled because the war went on (doc. 24). On 8 December, by a priest's account, Lúcia said she had perhaps been mistaken (doc. 30). Jacinta remembered a condition: the war would end if the people amended their lives (doc. 18).",
+      "sources": [
+        "fatima-dcf-selecao"
+      ],
+      "figures": [
+        "manuel-nunes-formigao",
+        "lucia-dos-santos-irma-lucia",
+        "francisco-marto",
+        "jacinta-marto"
       ]
     },
     {
@@ -603,6 +786,38 @@
         "fatima-dcf-selecao",
         "ecclesia-90-anos"
       ]
+    },
+    {
+      "id": "manuel-marques-ferreira",
+      "name": "Manuel Marques Ferreira",
+      "role": "Parish priest of Fátima from 1914 to 1919 or 1920 (the sources differ). He questioned Lúcia after each reported apparition and his notes are the earliest written layer of the case. He kept away from the Cova da Iria, denied in the press any part in the August detention, and issued no judgment.",
+      "dates": "1880–1945",
+      "country": "Portugal",
+      "sources": [
+        "fatima-dcf-selecao",
+        "leiria-fatima-paroco"
+      ]
+    },
+    {
+      "id": "artur-de-oliveira-santos",
+      "name": "Artur de Oliveira Santos",
+      "role": "Administrator of the county of Vila Nova de Ourém (May 1915 – December 1917, and again in 1919, 1922 and 1924) and founder of its Democratic Republican Centre. He detained the three children from 13 to 15 August 1917. This dataset has located no account of the detention written by him.",
+      "dates": "1884–1955",
+      "country": "Portugal",
+      "sources": [
+        "fatima-dcf-selecao"
+      ]
+    },
+    {
+      "id": "domingos-pinto-coelho",
+      "name": "Domingos Pinto Coelho",
+      "role": "Catholic lawyer, legitimist politician and newspaper writer, present at Fátima on 13 October 1917. In the Catholic daily A Ordem he judged what he had seen in the sun to be natural and asked Catholics to wait for the bishops.",
+      "dates": "1855–1944",
+      "country": "Portugal",
+      "sources": [
+        "analise-social-reis-2001",
+        "fatima-dcf-selecao"
+      ]
     }
   ],
   "organizations": [
@@ -704,7 +919,8 @@
       "url": "https://www.fatima.pt/pt/pages/narrativa-das-aparicoes",
       "publisher": "Santuário de Fátima",
       "publisherNote": "The Sanctuary's official narrative of the 1916 Angel and 1917 Marian apparitions — the custodian's own account, sympathetic by nature; used here for the canonical dates, places and crowd estimates it records.",
-      "type": "official"
+      "type": "official",
+      "lang": "pt"
     },
     {
       "id": "fatima-cronologia-videntes",
@@ -720,7 +936,9 @@
       "url": "https://www.fatima.pt/pt/documentacao/f001-documentacao-critica-de-fatima-selecao-de-documentos-1917-1930",
       "publisher": "Santuário de Fátima",
       "publisherNote": "A one-volume selection (free PDF at the linked page) from the Sanctuary's multi-volume critical edition of the primary documents: the 1917 interrogations, the full text of Avelino de Almeida's O Século article of 15 October 1917, the 3 May 1922 provision opening the canonical process, the commission's report of 13 April 1930 with its chapter on reported cures (doc. 120) and the minute of its approval (doc. 121), and the pastoral letter 'A Divina Providência' of 13 October 1930 (doc. 133). The PDF was downloaded and read for this dataset: the operative words quoted here were checked against pp. 549–550, where the bishop resolves '1º declarar como dignas de crédito as visões das crianças na Cova da Iria … nos dias 13 de maio a outubro de 1917; 2º permitir oficialmente o culto de Nossa Senhora de Fátima'.",
-      "type": "book"
+      "type": "book",
+      "issued": "2013",
+      "lang": "pt"
     },
     {
       "id": "cdf-message-fatima",
@@ -728,7 +946,9 @@
       "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20000626_message-fatima_en.html",
       "publisher": "Congregation for the Doctrine of the Faith (vatican.va)",
       "publisherNote": "The 26 June 2000 publication of the third part of the 'Secret' with Sister Lúcia's manuscript in facsimile, Cardinal Sodano's 13 May 2000 announcement and Cardinal Ratzinger's theological commentary — the primary source for the Secret's textual history (Third Memoir 31 August 1941; third part written 3 January 1944) and for the Church's own doctrine on private revelation.",
-      "type": "official"
+      "type": "official",
+      "issued": "2000-06-26",
+      "lang": "en"
     },
     {
       "id": "jp2-beatification-2000",
@@ -776,7 +996,10 @@
       "url": "https://www.leiria-fatima.pt/21-p-manuel-marques-ferreira-1880-1945-o-paroco-de-fatima/",
       "publisher": "Diocese de Leiria-Fátima",
       "publisherNote": "A biographical article by Luís Miguel Ferraz (19 December 2017) in the diocese's own '100 anos – Figuras & Factos' series, drawing on Luciano Cristino's entry in the Enciclopédia de Fátima — an official-Church source, sympathetic by nature, cited here for the parish priest's reserve in 1917 (including the words Lúcia's memoirs record him using), for his press denials over the August 1917 detention, and for the restored Diocese of Leiria having no resident bishop until May 1920.",
-      "type": "news"
+      "type": "news",
+      "author": "Ferraz, Luís Miguel",
+      "issued": "2017-12-19",
+      "lang": "pt"
     },
     {
       "id": "aas-38-1946",
@@ -1009,6 +1232,18 @@
       "publisher": "Holy See (vatican.va)",
       "publisherNote": "Cited as a completeness control, not for a text. Read in full: the May 1991 journey to Portugal is absent from the volume entirely — no occurrence of Fátima, Leiria or Cova da Iria — so vatican.va, not the gazette, is the citable host for the act of 13 May 1991.",
       "type": "official"
+    },
+    {
+      "id": "analise-social-reis-2001",
+      "title": "Fátima: a recepção nos diários católicos (1917-1930)",
+      "author": "Reis, Bruno Cardoso",
+      "issued": "2001",
+      "lang": "pt",
+      "url": "https://revistas.rcaap.pt/analisesocial/article/view/37141",
+      "publisher": "Análise Social, vol. XXXVI (158-159), pp. 249-299",
+      "publisherNote": "An article in an academic journal by a historian then at the Centro de Estudos de História Religiosa (Universidade Católica Portuguesa), who sets aside the question of whether the events were supernatural and studies how Catholic newspapers received them. The PDF linked from this page was read for this dataset; A Ordem itself was not opened, so Domingos Pinto Coelho's articles are cited here through his quotations and summary (pp. 260-266).",
+      "type": "academic",
+      "evidence": "Fátima pela militância católica"
     }
   ],
   "consecrations": {

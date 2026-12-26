@@ -40,13 +40,14 @@ was not touched by this wave.
 
 | Thing | State |
 |---|---|
-| `data/chronology.json` | 33 events, 6 facts, 6 figures, 4 organizations, 5 disambiguation items, 39 references, an `approvalLadder` and a `consecrations` section |
+| `data/chronology.json` | 38 events, 6 facts, 9 figures, 4 organizations, 5 disambiguation items, 40 references, an `approvalLadder`, a `numbersChart` (crowd estimates) and a `consecrations` section |
 | Date coverage | events 1881 → 2017; consecrations 1942 → 2022 |
-| Unverified dates | **1** — the 1916 Angel apparitions (`dateVerified: false`) |
-| `data/i18n/es.json` | 213/213 strings, hand-authored, `humanReviewed: false` |
-| `data/i18n/pt.json` | 213/213 strings, hand-authored, `humanReviewed: false` |
-| Optional viz (spine, map, swimlanes, lineage, charts) | **none declared** — the dataset carries no `threads`, `placesMap`, `numbersChart` etc., so none render |
-| `data/archives.json` | a snapshot for all 39 references; refreshed weekly by `wayback.yml` |
+| Unverified dates | **2** — the 1916 Angel apparitions and the parish priest's first questioning, which its edition dates 'c. 27 May 1917' (`dateVerified: false`) |
+| `data/i18n/es.json` | 245/245 strings, hand-authored, `humanReviewed: false` |
+| `data/i18n/pt.json` | 245/245 strings, hand-authored, `humanReviewed: false` |
+| Optional viz (spine, map, swimlanes, lineage, charts) | `numbersChart` only — crowd estimates written in 1917 against the parish priest's 1918 report. No `threads`, `placesMap` etc., so none of those render |
+| Book (`data/book.json`, `book/pt/`) | plan for 8 chapters covering all 38 events, none omitted; **1 written** (`seis-meses-em-1917`), the rest `planned`. `node scripts/book.js pt --draft` makes the PDF, which is not committed |
+| `data/archives.json` | a snapshot for all 40 references; refreshed weekly by `wayback.yml` |
 | `data/places.json` | **not vendored** — only needed if `placesMap` is ever declared |
 | Gate | `validate-data.js` ✔ · `build.js` ✔ (3 locales) · `node --test` ✔ 183/183 |
 | GitHub Pages | live at https://cronologia.github.io/fatima/ |
@@ -198,7 +199,7 @@ computed by re-running **`build.js`'s own walk** (`TRANSLATABLE_KEYS` plus the
 translates **only** `publisherNote`) — **not** from
 `scripts/translate.js --stats`, which is not the compiler.
 
-- 213 strings per locale, 213/213 present. `_meta.coverage` states this.
+- 245 strings per locale, 245/245 present. `_meta.coverage` states this.
 - `_meta.generatedBy` records the truth: **hand-authored by an LLM**
   (Claude Opus 5) directly against the English source. No machine-translation
   backend was involved; `scripts/translate.js` was never run.
