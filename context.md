@@ -4,14 +4,15 @@ State of the repository, for the next agent or human. Read together with
 `AGENTS.md` (working agreements + subject sourcing rules) and `KEYWORDS.md`
 (name variants and search traps).
 
-Last updated: **2026-08-05** (widened scope — before/after/reported miracles, core#71).
+Last updated: **2026-12-26** (corrections from the deep review, #27/#28).
 
 ---
 
 ## 1. What this repo is
 
 A compiled static chronology of the **reported apparitions at Fátima, Portugal
-(1917)** together with **what came before and after them (1881–2017)**, built
+(1917)** together with **what came before and after them (1881–2017; the consecrations section runs to
+2022)**, built
 from the `cronologia/core` template: one JSON file
 (`data/chronology.json`) → `build.js` → `docs/{en,es,pt}/`, served by GitHub
 Pages, zero runtime dependencies.
@@ -39,13 +40,13 @@ was not touched by this wave.
 
 | Thing | State |
 |---|---|
-| `data/chronology.json` | 33 events, 6 facts, 6 figures, 4 organizations, 4 disambiguation items, 31 references, an `approvalLadder` and a `consecrations` section |
-| Date coverage | 1881 → 2017 |
+| `data/chronology.json` | 33 events, 6 facts, 6 figures, 4 organizations, 5 disambiguation items, 39 references, an `approvalLadder` and a `consecrations` section |
+| Date coverage | events 1881 → 2017; consecrations 1942 → 2022 |
 | Unverified dates | **1** — the 1916 Angel apparitions (`dateVerified: false`) |
-| `data/i18n/es.json` | 193/193 strings, hand-authored, `humanReviewed: false` |
-| `data/i18n/pt.json` | 193/193 strings, hand-authored, `humanReviewed: false` |
+| `data/i18n/es.json` | 213/213 strings, hand-authored, `humanReviewed: false` |
+| `data/i18n/pt.json` | 213/213 strings, hand-authored, `humanReviewed: false` |
 | Optional viz (spine, map, swimlanes, lineage, charts) | **none declared** — the dataset carries no `threads`, `placesMap`, `numbersChart` etc., so none render |
-| `data/archives.json` | **not created** — `scripts/archive-refs.js` has never been run (needs network) |
+| `data/archives.json` | a snapshot for all 39 references; refreshed weekly by `wayback.yml` |
 | `data/places.json` | **not vendored** — only needed if `placesMap` is ever declared |
 | Gate | `validate-data.js` ✔ · `build.js` ✔ (3 locales) · `node --test` ✔ 183/183 |
 | GitHub Pages | live at https://cronologia.github.io/fatima/ |
@@ -136,7 +137,7 @@ the seventeen cases, and the minute of approval (doc. 121).
 
 ### The `consecrations` section (repo-local, not a template feature)
 
-Nine papal acts from 1942 to 2022, rendered below the chronology as a summary
+Eleven papal acts from 1942 to 2022, rendered below the chronology as a summary
 table plus one card per act. It exists because the owner asked for it on the
 premise that Fátima was approved because several popes each did part of a
 consecration. **The premise does not survive the dates and the section is built
@@ -149,7 +150,7 @@ value → build failure, exactly like the ladder's `status`):
 
 | Enum | Values | Why it exists |
 |---|---|---|
-| `kind` | `consecration` · `entrustment` · `exhortation` | Signum Magnum asks the FAITHFUL to renew their own consecration and is routinely counted as a papal one; the 2013 act calls itself an *affidamento* and never says "consecrate" |
+| `kind` | `consecration` · `entrustment` · `exhortation` | Signum Magnum asks the FAITHFUL to renew their own consecration and is routinely counted as a papal one; the 2013 act calls itself an *affidamento* and never says "consecrate". **Rule:** `consecration` where the pope's own words consecrate their object, even alongside "entrust" (1982, 1983, 1984); `entrustment` where they only entrust. 1991 differs by language and follows its Italian title |
 | `russia` | `named` · `unnamed` · `described` | The first of the two reported conditions. Only 1952 and 2022 are `named` |
 | `bishops` | `united` · `alone` · `unknown` | The second. Only 1984 and 2022 are `united` |
 
@@ -169,8 +170,15 @@ surrounding `text`, flagged as such.
 
 Findings worth keeping, all from reading the acts rather than the literature:
 
-- **1942** names neither Fátima nor Russia. The nearest is "ai popoli separati
-  per l'errore o per la discordia".
+- **1942**: the Portuguese broadcast names Fátima repeatedly; only the *prayer of
+  consecration* within it names neither Fátima nor Russia. The nearest is "Aos
+  povos pelo erro ou pela discórdia separados". The Italian page on vatican.va is
+  a different, shorter text: do not quote it as the broadcast.
+- **1984**: the convocation is the letter of 8 December 1983 (cited); the CDF
+  text says only that the bishops had been "convoked".
+- **Crowds, 13 October 1917**: 30,000–40,000 is *O Século* (doc. 13), about
+  50,000 is *Ilustração Portuguesa* (doc. 21), 50,000–70,000 is the Sanctuary
+  today. Never attribute the last range to the 1917 press.
 - **1952** (*Sacro vergente anno*, AAS 44, pp. 505–511, read from the gazette
   PDF) names Russia and never mentions Fátima.
 - **1964** is widely reported as Paul VI renewing the consecration. It is not:
@@ -190,7 +198,7 @@ computed by re-running **`build.js`'s own walk** (`TRANSLATABLE_KEYS` plus the
 translates **only** `publisherNote`) — **not** from
 `scripts/translate.js --stats`, which is not the compiler.
 
-- 150 strings per locale, 150/150 present. `_meta.coverage` states this.
+- 213 strings per locale, 213/213 present. `_meta.coverage` states this.
 - `_meta.generatedBy` records the truth: **hand-authored by an LLM**
   (Claude Opus 5) directly against the English source. No machine-translation
   backend was involved; `scripts/translate.js` was never run.
@@ -241,16 +249,16 @@ doc. 133 and read it. That is the single biggest verification gap.
    Portuguesa* run is cited via a Wikimedia Commons facsimile instead. 403 is
    **inconclusive, not dead** (`net-access`); a session with different egress
    should retry and, if it resolves, cite the Hemeroteca directly.
-3. **No Wayback snapshots yet.** `scripts/archive-refs.js` has never run;
-   `data/archives.json` does not exist, so the references intro reports "0 with
-   an Internet Archive fallback". Run it (or let `wayback.yml` run it) once the
-   repo is on GitHub. `preserve-sources` applies.
-4. **The reference list still leans official, and got more so.** 21 of 24 are
+3. **~~No Wayback snapshots yet.~~ CLOSED.** `wayback.yml` runs
+   `scripts/archive-refs.js` weekly and `data/archives.json` holds a snapshot
+   for every reference.
+4. **The reference list still leans official, and got more so.** Most are
    Sanctuary, diocesan or vatican.va/causesanti.va. Two additions widen it a
    little: `parlamento-separacao-1911` is a **civil** state source rather than
    an ecclesiastical one, and `leiria-fatima-bula-1918` is by a working
    historian (Saul António Gomes) reading the bull, though published by the
-   diocese. Observador remains the only independent outlet and there is still
+   diocese. Observador remains the only independent outlet (now cited for the 1922 bombing
+   and the start of the bulletin) and there is still
    **no academic press and no critical/skeptical source at all** — no historian
    of the Portuguese First Republic writing outside a diocesan series, nothing
    from the meteorological/optical debunking literature, nothing on the Cold War
@@ -267,7 +275,8 @@ doc. 133 and read it. That is the single biggest verification gap.
    contested terrain no source here supports handling carefully. Also **no
    individual reported cure is named as an event**: the seventeen 1924–1929
    cases are recorded as an enumeration in the commission's report because
-   `Voz da Fátima` itself is not reachable online from this session, so no
+   `Voz da Fátima` had not been located online. It is (fatima.pt, see #27), so
+   the cases can now be checked one by one; until then no
    per-case citation could be given.
 6. **`meta.threads` is undeclared, deliberately.** A lane taxonomy over this
    subject ("the seers' accounts" / "the Church's judgments" / "the public
@@ -288,13 +297,8 @@ doc. 133 and read it. That is the single biggest verification gap.
    institution names.
 9. **No corpus sweep has been run.** `KEYWORDS.md` lists expected traps, not
    findings. No zero has been established for anything.
-10. **`dateNote` is stored but never rendered.** Four events carry one (the 1918
-   restoration, the 1922 bulletin, the 1953 dedication, the 2017 decree) and
-   `build.js` has no branch for the field, so the disagreement lives in the data
-   and not on the page. Every one of those four also states the disagreement in
-   its `text`, which *is* rendered and translated, so nothing is hidden from a
-   reader — but the field itself is dead weight until the template renders it.
-   Same situation as `lourdes`, which is where the convention comes from.
+10. **~~`dateNote` is stored but never rendered.~~ CLOSED.** `build.js` renders
+   it under the event (core#73), and it is translated.
 11. **The Portuguese UI string for `not-found` reads `Não há registro de que
    este passo tenha ocorrido`.** `registro` is Brazilian; European Portuguese is
    `registo`, and the rest of this repo's pt is European. It is `UI` chrome in

@@ -1,14 +1,14 @@
 # Nossa Senhora de Fátima — Cronologia
 
 An open, source-referenced chronology of the **reported apparitions at Fátima,
-Portugal (1916–2017)**: what the three seers reported and when, what the
+Portugal, and what came before and after them (1881–2022)**: what the three seers reported and when, what the
 contemporary press recorded, what the Church ruled and in which document, and
 the later beatifications, canonizations and the 2000 publication of the
 "Third Secret".
 
 Part of the [Cronologia](https://github.com/cronologia) project family.
 
-- **Site** (once GitHub Pages is enabled): <https://cronologia.github.io/fatima/>
+- **Site** (GitHub Pages): <https://cronologia.github.io/fatima/>
 - **Source of truth:** [`data/chronology.json`](data/chronology.json)
 - **Published in:** English (authoritative), Spanish, Portuguese
 
