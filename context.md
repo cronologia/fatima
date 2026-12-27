@@ -46,7 +46,7 @@ was not touched by this wave.
 | `data/i18n/es.json` | 245/245 strings, hand-authored, `humanReviewed: false` |
 | `data/i18n/pt.json` | 245/245 strings, hand-authored, `humanReviewed: false` |
 | Optional viz (spine, map, swimlanes, lineage, charts) | `numbersChart` only — crowd estimates written in 1917 against the parish priest's 1918 report. No `threads`, `placesMap` etc., so none of those render |
-| Book (`data/book.json`, `book/pt/`) | plan for 8 chapters covering all 38 events, none omitted; **1 written** (`seis-meses-em-1917`), the rest `planned`. `node scripts/book.js pt --draft` makes the PDF, which is not committed |
+| Book | written in a separate, private repository, which reads this dataset by event `id` |
 | `data/archives.json` | a snapshot for all 40 references; refreshed weekly by `wayback.yml` |
 | `data/places.json` | **not vendored** — only needed if `placesMap` is ever declared |
 | Gate | `validate-data.js` ✔ · `build.js` ✔ (3 locales) · `node --test` ✔ 183/183 |
